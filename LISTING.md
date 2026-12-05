@@ -7,7 +7,7 @@ Paste these values in the developer dashboard.
 - **`manifest.json` → `description` must NOT contain the word `Obsidian`.** Keep it at **250 characters or fewer**.
 - **Edit listing** — Short description **200 characters or fewer**. Longer description **1000 characters or fewer** (spaces count). These limits are separate from the 250-character manifest cap.
 - **`authorUrl`** must be a GitHub **profile** URL, not the plugin repository.
-- **GitHub Release title** must include the version (e.g. `TableCSV 1.1.0`). CI sets this on tag push.
+- **GitHub Release title** must include the version (e.g. `TableCSV 2.4.1`). CI sets this on tag push.
 - **Release assets** (`main.js`, `manifest.json`, `styles.css`) are published via GitHub Actions with **artifact attestations**.
 
 ## Short description

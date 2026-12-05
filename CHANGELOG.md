@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.4.1 — 2026-12-06
+
+### Changed
+
+- Author display name: K-Tech Studio → **K-Tech Lab** (`manifest.json`, README). No behavior changes.
+
+### 日本語
+
+- 作者表記を K-Tech Lab に変更（機能変更なし）
+
 ## 2.4.0
 
 - Create a new `.tsv` from a folder (file explorer) or the command palette. It opens in Edit with a tab delimiter. CSV creation is unchanged. There is no CSV ↔ TSV conversion

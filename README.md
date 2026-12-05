@@ -70,11 +70,11 @@ Open `.csv` and `.tsv` files as tables inside your vault. View and filter, or ed
 
 ### Changelog
 
-See [CHANGELOG.md](./CHANGELOG.md). Latest: **2.4.0** — create a new `.tsv` from a folder or the command palette.
+See [CHANGELOG.md](./CHANGELOG.md). Latest: **2.4.1** — create a new `.tsv` from a folder or the command palette.
 
 ### Author
 
-K-Tech Studio
+K-Tech Lab
 
 ### Support
 
@@ -146,11 +146,11 @@ Vault内の `.csv` と `.tsv` を表として開きます。閲覧と絞り込�
 
 ### 更新履歴
 
-[CHANGELOG.md](./CHANGELOG.md) を参照。最新は **2.4.0** — フォルダまたはコマンドパレットから TSV を新規作成する。
+[CHANGELOG.md](./CHANGELOG.md) を参照。最新は **2.4.1** — フォルダまたはコマンドパレットから TSV を新規作成する。
 
 ### 作者
 
-K-Tech Studio
+K-Tech Lab
 
 ### サポート
 
@@ -202,7 +202,7 @@ Die Oberfläche folgt der Obsidian-Sprache (Japanisch, Englisch, Deutsch).
 
 ### Versionshinweise
 
-Siehe [CHANGELOG.md](./CHANGELOG.md). Aktuell: **2.4.0** — neue `.tsv` aus Ordner oder Befehlspalette.
+Siehe [CHANGELOG.md](./CHANGELOG.md). Aktuell: **2.4.1** — neue `.tsv` aus Ordner oder Befehlspalette.
 
 ### Lizenz
 
