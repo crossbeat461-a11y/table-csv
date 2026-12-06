@@ -1,5 +1,5 @@
 /*
-TableCSV 2.4.1
+TableCSV 2.4.2
 */
 'use strict';
 
