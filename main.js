@@ -3972,7 +3972,7 @@ class TableCsvView extends obsidian.TextFileView {
   }
 }
 
-var BMC_URL = 'https://buymeacoffee.com/k_tech_studio';
+var BMC_URL = 'https://buymeacoffee.com/k_tech_lab';
 
 function uiLang() {
   try {

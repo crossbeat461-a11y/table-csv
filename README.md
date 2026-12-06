@@ -7,7 +7,7 @@
 [![Obsidian downloads](https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=obsidian&color=%23483699&label=downloads&query=%24%5B%22table-csv%22%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json)](https://obsidian.md/plugins?id=table-csv)
 [![Release](https://img.shields.io/github/actions/workflow/status/crossbeat461-a11y/table-csv/release.yml?style=for-the-badge&label=Release)](https://github.com/crossbeat461-a11y/table-csv/actions/workflows/release.yml)
 ![Obsidian](https://img.shields.io/badge/Obsidian-1.8.7%2B-483699?style=for-the-badge&logo=obsidian&logoColor=white)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_studio)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/k_tech_lab)
 
 **[English](#readme-en)** · **[日本語](#readme-ja)** · **[Deutsch](#readme-de)**
 
@@ -78,7 +78,7 @@ K-Tech Lab
 
 ### Support
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ### Disclaimer (no warranty)
 
@@ -154,7 +154,7 @@ K-Tech Lab
 
 ### サポート
 
-[Buy Me a Coffee](https://buymeacoffee.com/k_tech_studio)
+[Buy Me a Coffee](https://buymeacoffee.com/k_tech_lab)
 
 ### 免責（無保証）
 
